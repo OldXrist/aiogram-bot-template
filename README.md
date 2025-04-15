@@ -33,7 +33,7 @@ poetry install
 ### Create a .env File
 ```ini
 BOT_TOKEN=<your_telegram_bot_token_here>
-ADMINS=123456789,987654321
+ADMIN_IDS=123456789,987654321
 LOG_LEVEL=DEBUG
 ```
 
