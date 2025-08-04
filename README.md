@@ -1,4 +1,4 @@
-# aiogram_bot_template
+# aiogram-bot-template
 
 This is a boilerplate for a Telegram bot built with [aiogram](https://github.com/aiogram/aiogram).  
 It includes SQLite for database storage, Poetry for dependency management, and Docker for easy deployment.
